@@ -130,8 +130,8 @@ Open-Meteo data.
   workaround for charts that screenshotted blank before they rendered
   server-side. Removed in full once SSR SVG made them redundant; see git
   history if the polling payload shapes are ever wanted back.
-- `wrangler` is pinned to 4.113.0 and `checkJs` is off: newer `wrangler types`
-  embeds `typeof import(…/_worker)` once a build exists, which would make
-  svelte-check type-check SvelteKit's bundled output.
+- Keep `checkJs` off: `wrangler types` embeds `typeof import(…/_worker)` once a
+  build exists, which would make svelte-check type-check SvelteKit's bundled
+  output.
 - The `openelectricity` client is constructed with explicit `apiKey` **and**
   `baseUrl` — its `process.env` fallbacks throw on workerd.
