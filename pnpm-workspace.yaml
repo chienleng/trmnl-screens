@@ -2,3 +2,5 @@ allowBuilds:
   workerd: true
   sharp: true
   esbuild: true
+minimumReleaseAgeExclude:
+  - '@chienleng/stratum-ui@0.13.0'
